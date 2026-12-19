@@ -1,2 +1,2 @@
-# NETTalesv0.9.2
+# NETTalesv
 update NETTales
