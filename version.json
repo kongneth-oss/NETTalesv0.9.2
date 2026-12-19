@@ -1,5 +1,8 @@
 {
-  "version": "0.9.2",
-  "url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/latest",
-  "notes": "NETTales 0.9.2"
+  "version": "0.9.3",
+  "url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/tag/v0.9.3",
+  "zip_url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/download/v0.9.3/NETTales-v0.9.3.zip",
+  "sha256": "c85539c65f3a6ef98cd8a70eb5ffdee004718fcaea8ef4fa219e7399d779b35c",
+  "notes": "Update now: ចុចម្តងដើម្បី update ស្វ័យប្រវត្តិ / One-click update from Preferences > About",
+  "released": "2026-12-19"
 }
