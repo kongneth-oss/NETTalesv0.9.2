@@ -1,8 +1,8 @@
 {
-  "version": "0.9.5",
-  "url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/tag/v0.9.5",
-  "zip_url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/download/v0.9.5/NETTales-v0.9.5.zip",
-  "sha256": "cc6ba1042c486150bf1db60ca9cdd375fa80c2ea60cd7346f238b18a38fb1be7",
-  "notes": "Undo/Redo · Projects · Emotion tags → VoxCPM · progress card · avatar · Loop/Fullscreen · multi-clip V1 · Light/Dark timeline · Safe zones, Grid & Guides, Brand · rotate/zoom video",
+  "version": "0.10.0",
+  "url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/tag/v0.10.0",
+  "zip_url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/download/v0.10.0/NETTales-v0.10.0.zip",
+  "sha256": "22d7a063c878bd61f27da21bc2400acc04e3384f14b9ff4e627beeff15dc9a38",
+  "notes": "Premiere-style Track/Clip editing · independent Media Clips · cross-track movement · smooth dragging · Snap to Grid · Snapping Guides · Effect Controls below Video",
   "released": "2026-12-19"
 }
