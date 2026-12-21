@@ -1,8 +1,8 @@
 {
   "version": "0.10.0",
   "url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/tag/v0.10.0",
-  "zip_url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/download/v0.10.0/NETTales-v0.10.0.zip",
-  "sha256": "22d7a063c878bd61f27da21bc2400acc04e3384f14b9ff4e627beeff15dc9a38",
-  "notes": "Premiere-style Track/Clip editing · independent Media Clips · cross-track movement · smooth dragging · Snap to Grid · Snapping Guides · Effect Controls below Video",
-  "released": "2026-12-19"
+  "zip_url": "https://github.com/kongneth-oss/NETTalesv0.9.2/releases/download/v0.10.0/NETTales%20v0.10.0.zip",
+  "sha256": "9d4043d44b90e1dfa42dc5903fc9672c34da0eaad9bc5d2f26f37fb38cc4bfc0",
+  "notes": "Timeline layout and long-project Fit fixes; safer trim gestures and protected audio lanes; mute-aware dub audition and wired voice-over recording; A1 replacement waveform race handling; timeline schema v3 and project persistence.",
+  "released": "2026-12-20"
 }
